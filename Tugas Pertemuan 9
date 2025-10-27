@@ -20,3 +20,14 @@ print(buah)
 
 # Tampilkan 3 buah pertama
 print(buah[:3])
+
+
+angka = [45, 12, 78, 23, 56, 89, 34]
+
+# Urutkan list secara ascending
+angka.sort()
+print(angka)
+
+# Urutkan list secara descending
+angka.reverse()
+print(angka)
